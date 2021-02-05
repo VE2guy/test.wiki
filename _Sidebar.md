@@ -1,5 +1,4 @@
-**Download**
-
+Download
 FAQ
 Documentation
 Licensing
