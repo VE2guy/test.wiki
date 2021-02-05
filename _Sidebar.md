@@ -1,4 +1,4 @@
-* Download[ Download](www.google.ca)
+* [Download](Download)
 * FAQ
 * Documentation
 * Licensing
