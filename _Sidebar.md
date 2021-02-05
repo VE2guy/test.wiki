@@ -1,5 +1,5 @@
 * [Download](Download)
-* [FAQ] (FAQ)
+* [FAQ](FAQ)
 * Documentation
 * Licensing
 * Supported Radios
